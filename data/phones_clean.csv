@@ -1,18 +1,19 @@
-title,rear_camera,front_camera,processor,price_inr,ram_gb,rom_gb,battery_mah,warranty_years
-"POCO X8 5G (Frost White, 128 GB)",50MP + 2MP,16MP Front Camera,6s Gen 4 Processor,27999,6,128,9000,1.0
-"MOTOROLA g37 power (PANTONE Impenetrable, 128 GB)",50MP Rear Camera,8MP Front Camera,Dimensity 6400 Processor,25999,8,128,7000,1.0
-"OnePlus N6 5G (Fresh Mint, 128 GB)",50MP Rear Camera,,,23521,4,128,8000,1.0
-"Samsung Galaxy M17 5G (Moonlight Silver, 128 GB)",50MP Rear Camera,,,21690,6,128,5000,1.0
-"OnePlus N6 5G (Fresh Mint, 128 GB)",50MP Rear Camera,,,26942,6,128,8000,1.0
-"MOTOROLA G77 Power (PANTONE Fuchsia Red, 128 GB)",50MP + 8MP,32MP Front Camera,Dimensity 6400 Processor,27999,8,128,7000,1.0
-"Samsung M47 5G (Rogue Red, 128 GB)",50MP Rear Camera,,,27186,6,128,6000,1.0
-"IQOO Z11xa 5G (Prismatic Green, 128 GB)",50MP Rear Camera,,,27158,8,128,7200,1.0
-"REDMI Note 15 SE 5G (Crimson Reserve, 256 GB)",50MP Rear Camera,20MP Front Camera,Snapdragon 6 Gen 3 Processor,29999,8,256,5800,1.0
-"Samsung Galaxy A17 5G (Black, 128 GB)",50MP + 5MP + 2MP,13MP Front Camera,Samsung Exynos 1330 Processor,25599,8,128,5000,1.0
-"REDMI Note-14 Pro+ 5G (Spectre Blue, 128 GB)",50MP + 50MP + 8MP,20MP Front Camera,7s Gen 3 Processor,27885,8,128,6200,1.0
-"MOTOROLA G77 Power (PANTONE Nautical Blue, 128 GB)",50MP + 8MP,32MP Front Camera,Dimensity 6400 Processor,27999,8,128,7000,1.0
-"realme P4R 5G (Silver Glare, 256 GB)",50MP Rear Camera,8MP Front Camera,Dimensity 6300 Processor,28999,6,256,8000,1.0
-"Samsung Galaxy A17 5G (Blue, 128 GB)",50MP + 5MP + 2MP,13MP Front Camera,Samsung Exynos 1330 Processor,27499,8,128,5000,1.0
-"IQOO Z11x 5G (Eclipse Black, 128 GB)",50MP Rear Camera,,,29296,8,128,7200,1.0
-"Samsung Galaxy A17 5G (Gray, 128 GB)",50MP + 5MP + 2MP,13MP Front Camera,Samsung Exynos 1330 Processor,26448,8,128,5000,1.0
-"REDMI Note 15 SE 5G Snapdragon (Crimson Reserve, 128 GB)",50MP Rear Camera,20MP Front Camera,Snapdragon 6 Gen 3 Processor,27999,8,128,5800,1.0
+title,price_inr,ram_gb,rom_gb,rear_camera,front_camera,battery_mah,processor,warranty_years,source_url
+"realme P4x 5G (Matte Silver, 128 GB)",23999,8,128,50MP + 2MP,8MP Front Camera,7000,Dimensity 7400 Ultra Processor,1.0,https://www.flipkart.com/realme-p4x-5g-matte-silver-128-gb/p/itm575b1540859e4?pid=MOBHN7A8HYC9BPAU
+"vivo T5x 5G (Cosmic Green, 128 GB)",27999,6,128,50MP + 2MP,32MP Front Camera,7200,Dimensity 7400-Turbo Processor,1.0,https://www.flipkart.com/vivo-t5x-5g-cosmic-green-128-gb/p/itm7da8aa253e72b?pid=MOBHQC8ZMRCP62TS
+"MOTOROLA g max (PANTONE Stargazer, 128 GB)",27999,6,128,50MP + 8MP,32MP Front Camera,7000,Snapdragon 6s Gen 4 Processor,1.0,https://www.flipkart.com/motorola-g-max-pantone-stargazer-128-gb/p/itm1f70183e81a81?pid=MOBHPR973RGUH7WW
+"OnePlus N6 5G (Midnight Green, 128 GB)",26869,6,128,50MP Rear Camera,,8000,,1.0,https://www.flipkart.com/oneplus-n6-5g-midnight-green-128-gb/p/itm73a3c7e824695?pid=MOBHZVFJXH4NR5V9
+"REDMI Note 15 SE 5G Snapdragon (Crimson Reserve, 128 GB)",25999,6,128,50MP Rear Camera,20MP Front Camera,5800,Snapdragon 6 Gen 3 Processor,1.0,https://www.flipkart.com/redmi-note-15-se-5g-snapdragon-crimson-reserve-128-gb/p/itm9673d59744d29?pid=MOBHN52FTTUWZGBA
+"realme P4 5G (Steel Grey, 256 GB)",29999,8,256,50MP + 8MP,16MP Front Camera,7000,Mediatek Dimensity 7400 Processor,1.0,https://www.flipkart.com/realme-p4-5g-steel-grey-256-gb/p/itmf836e6de035a5?pid=MOBHHWGMPZGHTK3T
+"vivo T5x 5G (Satin Silver, 128 GB)",27999,6,128,50MP + 2MP,32MP Front Camera,7200,Dimensity 7400-Turbo Processor,1.0,https://www.flipkart.com/vivo-t5x-5g-satin-silver-128-gb/p/itm7da8aa253e72b?pid=MOBHQC8ZUXZ4YM5F
+"realme P4x 5G (Lake Green, 128 GB)",23999,8,128,50MP + 2MP,8MP Front Camera,7000,Dimensity 7400 Ultra Processor,1.0,https://www.flipkart.com/realme-p4x-5g-lake-green-128-gb/p/itm575b1540859e4?pid=MOBHN7A8P2KPBEVZ
+"realme P4x 5G (Elegant Pink, 128 GB)",23999,8,128,50MP + 2MP,8MP Front Camera,7000,Dimensity 7400 Ultra Processor,1.0,https://www.flipkart.com/realme-p4x-5g-elegant-pink-128-gb/p/itm575b1540859e4?pid=MOBHN7A8XGT43KXX
+"MOTOROLA g max (PANTONE Stargazer, 128 GB)",25999,4,128,50MP + 8MP,32MP Front Camera,7000,Snapdragon 6s Gen 4 Processor,1.0,https://www.flipkart.com/motorola-g-max-pantone-stargazer-128-gb/p/itm5158b790a1d87?pid=MOBHPR97ZZEGJFHD
+"MOTOROLA G77 Power (PANTONE Impenetrable, 128 GB)",27999,8,128,50MP + 8MP,32MP Front Camera,7000,Dimensity 6400 Processor,1.0,https://www.flipkart.com/motorola-g77-power-pantone-impenetrable-128-gb/p/itm51ed7660ab052?pid=MOBHNEZPY2XEQHKG
+"vivo T5x 5G (Flame Red, 128 GB)",27999,6,128,50MP + 2MP,32MP Front Camera,7200,Dimensity 7400-Turbo Processor,1.0,https://www.flipkart.com/vivo-t5x-5g-flame-red-128-gb/p/itm7da8aa253e72b?pid=MOBHQC8ZE5PQMZPH
+"Samsung Galaxy F70 5G (Vivid Violet, 128 GB)",25499,6,128,50MP + 5MP,13MP Front Camera,5000,Exynos 1330 Processor,1.0,https://www.flipkart.com/samsung-galaxy-f70-5g-vivid-violet-128-gb/p/itm14b2eff75eab8?pid=MOBHRV4XHZ7QJMYF
+"MOTOROLA g max (PANTONE Alaskan Blue, 128 GB)",27999,6,128,50MP + 8MP,32MP Front Camera,7000,Snapdragon 6s Gen 4 Processor,1.0,https://www.flipkart.com/motorola-g-max-pantone-alaskan-blue-128-gb/p/itm0462be1b11c62?pid=MOBHPR97JZH6FEXN
+"Samsung Galaxy F70 5G (Bold Black, 128 GB)",25499,6,128,50MP + 5MP,13MP Front Camera,5000,Exynos 1330 Processor,1.0,https://www.flipkart.com/samsung-galaxy-f70-5g-bold-black-128-gb/p/itm14b2eff75eab8?pid=MOBHRV4XGJ2DXM6E
+"MOTOROLA g max (PANTONE Alaskan Blue, 128 GB)",25999,4,128,50MP + 8MP,32MP Front Camera,7000,Snapdragon 6s Gen 4 Processor,1.0,https://www.flipkart.com/motorola-g-max-pantone-alaskan-blue-128-gb/p/itm8262d28cc372f?pid=MOBHPR97WZGCHK6F
+"OnePlus Nord CE6 Lite (Hyper Black, 128 GB)",29150,8,128,50MP Rear Camera,8MP Front Camera,7000,Mediatek Dimensity 7400 Processor,1.0,https://www.flipkart.com/oneplus-nord-ce6-lite-hyper-black-128-gb/p/itm894a5599b758b?pid=MOBHN8CA4A6Z3KMZ
+"MOTOROLA g37 power (PANTONE Impenetrable, 128 GB)",25999,8,128,50MP Rear Camera,8MP Front Camera,7000,Dimensity 6400 Processor,1.0,https://www.flipkart.com/motorola-g37-power-pantone-impenetrable-128-gb/p/itme156c3f7d6280?pid=MOBHMX5Y6G5HKRFS

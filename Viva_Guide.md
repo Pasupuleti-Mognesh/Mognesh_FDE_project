@@ -60,3 +60,7 @@ It adds new rows while preserving the rows already stored. Running the same load
 **How do you prove the load worked?**
 
 I use `SELECT COUNT(*)` before and after loading. The increase should equal `len(clean)`. I also use `SELECT` to compare saved values with the DataFrame and inspect the rows in Supabase Table Editor. A matching count alone cannot prove the prices or units are correct.
+
+**What changed when you used the mid-semester phone URL?**
+
+The first page had 24 listings. Six cost at least ₹30,000. I loaded the other 18 into fde_midsem_phones and checked them against my cleaned CSV. One listing lacked a processor and a front camera value. I excluded it only from calculations that need those fields.

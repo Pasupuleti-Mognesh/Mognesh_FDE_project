@@ -45,7 +45,11 @@ For a Guess Phoenix showing ₹15,996 and a crossed-out ₹19,995, I keep ₹15,
 
 **How do you check the movie data?**
 
-I check that the API returned 250 rows and 250 distinct IMDb IDs. I clean the year and rating as numbers, retain blank values where the API has no budget or score, and compare the Supabase row count with the CSV.
+I check that the API returned 250 rows and 250 distinct IMDb IDs. I clean the year and rating as numbers, retain blank values where the API has no budget or score, and compare each saved Supabase row with the clean CSV. The notebook reads `RAPIDAPI_KEY` from the environment and never saves the key in a cell. Without a key, it uses the saved API response CSV.
+
+**How do you avoid inserting the same movie batch twice?**
+
+The notebook creates `fde_movies` with the IMDb ID as its primary key. It inserts the data only when the table is empty. If all 250 rows are already there, it checks every saved value against the clean data and skips the insert. A partial table stops so I can review it instead of risking duplicate rows.
 
 ## Loading and checking
 

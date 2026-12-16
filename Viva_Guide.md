@@ -7,7 +7,7 @@ PRN 250200196 · Section 2 · Foundations of Data Engineering
 
 **What does your project do?**
 
-I collect product listings, clean the values in Python and save the results in Supabase. I scrape cars, phones, smart TVs and watches. I also request sample laptop data from the DummyJSON API.
+I collect product listings, clean the values in Python and save the results in Supabase. I scrape cars, phones, smart TVs and watches. I also request the IMDb Top 250 movie list through RapidAPI.
 
 **What does ETL mean?**
 
@@ -15,7 +15,7 @@ Extract means reading data from a source. Transform means cleaning or calculatin
 
 **How does scraping differ from an API call?**
 
-Requests downloads the response. For a web page, BeautifulSoup finds the product details inside the HTML. For the laptop API, `response.json()` gives me structured data. I read the list under `products`.
+Requests downloads the response. For a web page, BeautifulSoup finds product details inside the HTML. For the movie API, `response.json()` gives me 250 structured movie records. I keep the IMDb ID, title, year, genres, runtime, rating, votes and available score and earnings fields.
 
 **Why use pandas?**
 
@@ -43,9 +43,9 @@ Some listings offer one year on the TV plus one extra year on the panel. I recor
 
 For a Guess Phoenix showing ₹15,996 and a crossed-out ₹19,995, I keep ₹15,996. When a watch has zero reviews, I leave its rating empty. Counting the displayed 0.00 as a score would pull down the average.
 
-**How do you calculate a laptop’s sale price?**
+**How do you check the movie data?**
 
-I subtract `price × discount_pct / 100` from the price and round the result to two decimals. For example, 1,999.99 with a 4.69% discount becomes 1,906.19. I set `in_stock` to true when stock is positive.
+I check that the API returned 250 rows and 250 distinct IMDb IDs. I clean the year and rating as numbers, retain blank values where the API has no budget or score, and compare the Supabase row count with the CSV.
 
 ## Loading and checking
 

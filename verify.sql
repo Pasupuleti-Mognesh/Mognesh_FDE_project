@@ -10,6 +10,6 @@ SELECT COUNT(*) FROM public.fde_midsem_phones;
 SELECT * FROM public.fde_watches ORDER BY id;
 SELECT COUNT(*) FROM public.fde_watches;
 
-SELECT * FROM public.fde_laptops ORDER BY id;
-SELECT COUNT(*) FROM public.fde_laptops;
+SELECT * FROM public.fde_movies ORDER BY id;
+SELECT COUNT(*) FROM public.fde_movies;
 

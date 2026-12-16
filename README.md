@@ -20,10 +20,10 @@ P.Mognesh, PRN 250200196, Section 2
 | CarDekho cars | 20 | 20 | 20 |
 | Flipkart phones | 24 | 18 | 18 |
 | JustWatches | 16 | 16 | 16 |
-| DummyJSON sample laptops | 5 | 5 | 5 |
-| Total | 113 | 103 | 103 |
+| IMDb Top 250 via RapidAPI | 250 | 250 | pending |
+| Total | 358 | 348 | 98 previous rows; movie load pending |
 
-The run used HTML saved during the live scrape and a live DummyJSON call. The scripts removed four repeated TV model IDs and six phones that failed the price limit. SQL counts and comparisons against pandas confirmed the results.
+The run used HTML saved during the live scrape and a live RapidAPI Top 250 Movies call. The scripts removed four repeated TV model IDs and six phones that failed the price limit. The four web tables were previously verified in Supabase. The new movie table still needs loading and verification.
 
 ## Running the project
 
@@ -36,3 +36,4 @@ The run used HTML saved during the live scrape and a live DummyJSON call. The sc
 ## Mid-semester work
 
 The four web datasets follow Tasks 1 (cars), 2 (watches), 3 (televisions) and 6 (phones). Each section answers 16 questions. The dashboards folder contains the four saved figures. The analysis cells can run from their cleaned CSV files. The separate midsem1 notebook covers Task 6.
+

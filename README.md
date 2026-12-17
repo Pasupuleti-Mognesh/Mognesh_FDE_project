@@ -2,7 +2,7 @@
 
 P.Mognesh, PRN 250200196, Section 2
 
-[Private GitHub repository](https://github.com/Pasupuleti-Mognesh/Mognesh_FDE_project)
+[Public GitHub repository](https://github.com/Pasupuleti-Mognesh/Mognesh_FDE_project)
 
 ## What to open
 
